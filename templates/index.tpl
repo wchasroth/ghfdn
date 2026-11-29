@@ -1,3 +1,4 @@
+{nocache}
 <!doctype html>
 <html lang="en">
 <head>
@@ -95,3 +96,4 @@ This will save you time at checkout!
 </div>
 </body>
 <html>
+{/nocache}

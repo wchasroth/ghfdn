@@ -15,5 +15,5 @@ $env    = new EnvFile("_env");
 
 $smarty = new SmartyPage();
 $smarty->assign ('text',    "Hello, world");
-$smarty->assign ('idempotency_key', uniqid('', true));
+$smarty->assign ('idempotency_key', bin2hex(random_bytes(16)));
 $smarty->display('index.tpl');
